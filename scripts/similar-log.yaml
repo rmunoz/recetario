@@ -79,3 +79,11 @@ entradas:
     fallo_lexico: false
     falso_positivo: false
     nota: no hay cremas ni sopas de zanahoria en el repositorio
+  - fecha: 2026-11-28
+    candidata: Trinxat de brócoli y acelgas
+    mejor_coincidencia: tortilla-de-brocoli-y-queso
+    puntuacion: 0.16
+    decision: nueva
+    fallo_lexico: false
+    falso_positivo: false
+    nota: comparten el brócoli, pero es un puré de patata y verdura dorado en sartén, no una tortilla
