@@ -1,0 +1,35 @@
+titulo: Ensalada de otoño con manzana, cheddar y salvia crujiente
+tags: [ensalada, manzana, cheddar, queso, lechuga, salvia, verdura, guarnicion, vegetariana, otono]
+raciones: 2
+kcal_racion: 210
+proteina_racion_g: 7
+aceite_cucharillas: 1
+momento: [guarnicion, comida, cena]
+sodio: medio
+ingredientes:
+  - grupo: Salvia crujiente
+    items:
+      - texto: 1 cucharilla de aceite de oliva virgen extra
+        ingrediente: aceite-oliva
+      - texto: 12 hojas de salvia medianas o grandes
+      - texto: sal fina y pimienta
+  - grupo: Aliño
+    items:
+      - texto: 2 cucharaditas de miel
+      - texto: 1 cucharadita de mostaza de Dijon
+      - texto: 40 ml de zumo de limón (1 limón grande)
+      - texto: ½ chalota pequeña (unos 25 g), picada fina
+  - grupo: Ensalada
+    items:
+      - texto: 225 g de manzana dulce y crujiente (1 grande o 2 pequeñas, tipo Fuji o Pink Lady)
+      - texto: 40 g de queso cheddar curado, en dados
+      - texto: 2 cucharadas de perejil picado
+      - texto: 1 lechuga francesa o trocadero pequeña (unos 150 g), en trozos
+pasos:
+  - Calentar el aceite a fuego medio en una sartén antiadherente pequeña, unos 2-3 minutos, hasta que una hoja de salvia chisporrotee nada más tocarlo.
+  - Freír las hojas en dos tandas, moviéndolas con un tenedor, hasta que el aceite deje de burbujear y queden crujientes, alrededor de 1 minuto. Pasarlas a un plato con papel de cocina, salpimentarlas y reservar el aceite que quede en la sartén.
+  - En un bol grande, mezclar el zumo de limón con la miel, la mostaza y la chalota. Añadir el aceite de la salvia, ya templado, y batir hasta que ligue.
+  - Cortar la manzana en gajos finos (de medio centímetro más o menos), echarlos al bol y removerlos en el aliño con una pizca de sal para que no se oxiden.
+  - Incorporar el queso y el perejil y mezclar. Añadir la lechuga con cuidado, sin machacarla.
+  - Servir al momento, repartiendo la manzana y el queso por encima de la lechuga, y coronar con las hojas de salvia enteras o desmenuzadas.
+fuente: https://cooking.nytimes.com/recipes/1023529-fall-salad-with-apples-cheddar-and-crispy-sage

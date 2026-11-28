@@ -39,3 +39,11 @@ entradas:
     fallo_lexico: false
     falso_positivo: false
     nota: solo comparten la vinagreta con pasas; la base (kale crudo masajeado y nueces) es distinta
+  - fecha: 2026-11-28
+    candidata: Ensalada de otoño con manzana, cheddar y salvia crujiente
+    mejor_coincidencia: col-asada-con-pure-de-manzana-y-salsa-de-mostaza
+    puntuacion: 0.18
+    decision: nueva
+    fallo_lexico: false
+    falso_positivo: false
+    nota: solo comparten ingredientes sueltos (manzana, mostaza, limón); el plato es distinto
