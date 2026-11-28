@@ -1,0 +1,29 @@
+titulo: Arroz frito con pavo
+tags: [arroz, pavo, huevo, verdura, salteado, plato-principal, sarten, aprovechamiento, asiatica]
+raciones: 2
+kcal_racion: 330
+proteina_racion_g: 29
+aceite_cucharillas: 1
+momento: [comida, cena]
+sodio: medio
+ingredientes:
+  - texto: ½ cucharilla de aceite de oliva
+    ingrediente: aceite-oliva
+  - texto: 200 g de verduras congeladas (judías verdes troceadas, o mezcla de pimiento, maíz y tirabeques)
+  - texto: 1 diente de ajo pequeño, picado
+  - texto: 180 g de arroz blanco cocido, mejor del día anterior y frío (unos 60 g en crudo)
+  - texto: 140 g de pechuga de pavo cocida (sobras), picada o desmenuzada
+  - texto: 1 cucharada de salsa de soja
+    ingrediente: salsa-soja
+  - texto: 1 huevo, batido
+  - texto: ½ cucharilla de aceite de sésamo tostado
+  - texto: 1 cebolleta tierna pequeña, en rodajas finas
+pasos:
+  - Calentar el aceite de oliva a fuego medio en una sartén grande antiadherente. Echar las verduras sin descongelar y saltearlas, removiendo a menudo, de 4 a 5 minutos, hasta que se deshielen y empiecen a dorarse. No hace falta sal, la soja ya aporta de sobra.
+  - Añadir el ajo y cocinar 1 minuto más, sin dejar de remover, hasta que huela.
+  - Incorporar el arroz y deshacer con la espátula los grumos hasta separar los granos. Añadir enseguida el pavo y mezclar unos 15-20 segundos.
+  - Regar con la salsa de soja y seguir removiendo hasta que todo quede bien teñido. Si algo se pega, ayudarse con un chorrito de agua en vez de más aceite.
+  - Subir el fuego a medio-alto y abrir un hueco en el centro. Verter el huevo batido y dejarlo cuajar entre 20 y 30 segundos.
+  - Romper el huevo con la espátula e integrarlo en el arroz, removiendo hasta que esté hecho y repartido por todo el plato.
+  - Terminar con el aceite de sésamo y la cebolleta, dar unas vueltas más a la sartén y servir.
+fuente: https://cooking.nytimes.com/recipes/763847691-turkey-fried-rice

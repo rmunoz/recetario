@@ -55,3 +55,11 @@ entradas:
     fallo_lexico: false
     falso_positivo: false
     nota: comparten solo ingredientes sueltos del aliño (mostaza, limón, miel, chalota); base, fruta y queso distintos
+  - fecha: 2026-11-28
+    candidata: Arroz frito con pavo
+    mejor_coincidencia: tofu-glaseado
+    puntuacion: 0.13
+    decision: nueva
+    fallo_lexico: false
+    falso_positivo: false
+    nota: nada parecido en el repositorio; solo comparten soja, sésamo y cebolleta
