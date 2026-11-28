@@ -2,9 +2,9 @@
 """Find the recipes in recetas/ most similar to a candidate recipe.
 
 Usage:
-    python scripts/find_similar.py <candidate.yaml> [--top 5] [--json]
-    python scripts/find_similar.py --evaluate     # do variants find their main recipe?
-    python scripts/find_similar.py --status       # evaluate + log check: should we move to phase 2?
+    uv run python scripts/find_similar.py <candidate.yaml> [--top 5] [--json]
+    uv run python scripts/find_similar.py --evaluate     # do variants find their main recipe?
+    uv run python scripts/find_similar.py --status       # evaluate + log check: should we move to phase 2?
 
 The candidate is a draft YAML with the same schema as a recipe (only
 `titulo`, `tags` and `ingredientes` are needed). Similarity is lexical, no
@@ -20,7 +20,7 @@ skill) and prints whether the lexical approach is still enough or phase 2
 (local embeddings) is worth considering. The thresholds are the constants
 below; tune them here and in the log header together.
 
-Needs PyYAML (pip install pyyaml).
+Needs PyYAML (declared in pyproject.toml; run it with uv run).
 """
 import argparse
 import json
@@ -33,7 +33,7 @@ from pathlib import Path
 try:
     import yaml
 except ImportError:
-    print("Missing PyYAML. Install it with: pip install pyyaml", file=sys.stderr)
+    print("Missing PyYAML. Run this script with: uv run python <script>", file=sys.stderr)
     sys.exit(1)
 
 W_INGREDIENTS, W_TITLE, W_TAGS = 0.55, 0.30, 0.15

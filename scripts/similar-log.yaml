@@ -4,7 +4,7 @@
 # a embeddings locales (fase 2). Lo rellena la skill al terminar cada comprobación y se
 # comitea junto con la receta (o sin ella, si se descartó). Se evalúa con:
 #
-#   python scripts/find_similar.py --status
+#   uv run python scripts/find_similar.py --status
 #
 # Cada entrada:
 #   fecha: AAAA-MM-DD

@@ -12,10 +12,15 @@ if [ -z "$yaml_staged" ]; then
     exit 0
 fi
 
+if ! command -v uv >/dev/null 2>&1; then
+    echo "Falta uv (https://docs.astral.sh/uv/); el hook lo usa para tener PyYAML." >&2
+    exit 1
+fi
+
 echo "Validando YAML antes de comitear..."
 
 while IFS= read -r f; do
-    python3 -c "import sys, yaml; yaml.safe_load(open(sys.argv[1], encoding='utf-8'))" "$f" || {
+    uv run python -c "import sys, yaml; yaml.safe_load(open(sys.argv[1], encoding='utf-8'))" "$f" || {
         echo "YAML inválido: $f" >&2
         exit 1
     }
@@ -23,7 +28,7 @@ done <<< "$yaml_staged"
 
 tmp_dir=$(mktemp -d)
 trap 'rm -rf "$tmp_dir"' EXIT
-if ! python3 scripts/generate_site.py --output "$tmp_dir"; then
+if ! uv run python scripts/generate_site.py --output "$tmp_dir"; then
     echo "generate_site.py ha fallado con los YAML actuales; revisa el error antes de comitear." >&2
     exit 1
 fi

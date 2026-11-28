@@ -10,10 +10,10 @@ Combina las recetas del repositorio del usuario con su desayuno fijo y sus plato
 ## Antes de empezar
 
 1. **Localiza las recetas.** Pide al usuario que suba los `.yaml` del repositorio o la carpeta si no están en `/mnt/user-data/uploads`. Cuando los tengas, ejecuta:
-   `python scripts/read_recipes.py <carpeta_de_recetas>`
+   `uv run python .claude/skills/plan-semanal-comidas/scripts/read_recipes.py <carpeta_de_recetas>`
    Te da una tabla con kcal, proteína, aceite, momento y tags, y avisa de campos que faltan. Si hay avisos, no inventes los datos que faltan: usa los que tengas, dilo y propón completarlos con la skill `receta-adaptada`.
 2. **Mira el histórico.** Si existe `plan/`, ejecuta:
-   `python scripts/read_plans.py <carpeta_plan>`
+   `uv run python .claude/skills/plan-semanal-comidas/scripts/read_plans.py <carpeta_plan>`
    Te da, semana a semana (más reciente primero), qué receta o plato se usó cada día, y un recuento total por receta. Úsalo para no repetir lo de la semana anterior y para saber qué recetas llevan más tiempo sin aparecer. Si `plan/` no existe o está vacío, es la primera semana: no hay nada que mirar.
 3. **Carga las restricciones.** Lee `dieta.md` en la raíz del repositorio. Si no existe, lee `references/perfil-dieta.md` y avisa de que falta `dieta.md`.
 4. **Pregunta solo lo que cambie el plan**, y como mucho una cosa: por ejemplo, días con comida fuera de casa o ingredientes que no quieren repetir. Si el usuario ya dio esa información, no preguntes.

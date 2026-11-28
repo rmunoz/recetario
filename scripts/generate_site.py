@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
 """Generate the static site in docs/ from the recipes in recetas/*.yaml.
 
-Usage: python scripts/generate_site.py
+Usage: uv run python scripts/generate_site.py
 
 No backend, no build step in the site itself: the output is plain
 .html, .css and .js meant to be published with GitHub Pages serving
 /docs on the main branch. Run it by hand and commit docs/ whenever a
 recipe changes.
 
-Needs PyYAML (pip install pyyaml).
+Needs PyYAML (declared in pyproject.toml; run it with uv run).
 
 The displayed page text (labels, headings) stays in Spanish on purpose:
 the site is for the user's own Spanish-language recipes. Only the code
@@ -27,7 +27,7 @@ from urllib.parse import quote
 try:
     import yaml
 except ImportError:
-    print("Missing PyYAML. Install it with: pip install pyyaml", file=sys.stderr)
+    print("Missing PyYAML. Run this script with: uv run python <script>", file=sys.stderr)
     sys.exit(1)
 
 ROOT = Path(__file__).resolve().parent.parent

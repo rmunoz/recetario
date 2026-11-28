@@ -15,6 +15,8 @@ Repositorio personal de Ricardo para gestionar recetas, ingredientes y planes se
 ├── imagenes/                  # fotos propias de recetas, referenciadas desde imagen: imagenes/<slug>.jpg
 ├── plan/
 │   └── YYYY/semanaXX.yaml    # (opcional) planes semanales guardados
+├── pyproject.toml            # entorno de los scripts (uv); PyYAML es la única dependencia
+├── uv.lock                   # versiones fijadas; se comitea
 ├── scripts/
 │   ├── generate_site.py      # genera docs/ a partir de recetas/*.yaml (admite --output para validar sin tocar docs/)
 │   ├── find_similar.py       # busca recetas parecidas a una candidata (ingredientes, título, tags); lo usa receta-adaptada
@@ -117,8 +119,8 @@ No inventes un ingrediente nuevo en este directorio por iniciativa propia: lo cr
 
 ## Skills
 
-- `receta-adaptada`: se usa cuando Ricardo pega una receta o dicta una propia. Si viene en otro idioma, la traduce y convierte sus unidades a métrico. Antes de adaptar, comprueba con `python scripts/find_similar.py <borrador.yaml>` (necesita PyYAML) si ya hay una receta parecida y propone descartar, añadir como variante o añadir como nueva. Registra cada comprobación en `scripts/similar-log.yaml` y avisa si `--status` recomienda pasar a la fase 2 (embeddings locales). Adapta (si procede, incluida la regionalización de ingredientes poco comunes en España, con un informe aparte para validarla), escala, estima kcal, valora el encaje y crea el fichero.
-- `plan-semanal-comidas`: monta la semana con el desayuno fijo, comida, cena y merienda opcional, respetando los límites de arriba, e intenta incluir cada semana alguna receta que no se haya usado en semanas anteriores. Para leer las recetas usa `python .claude/skills/plan-semanal-comidas/scripts/read_recipes.py recetas/`, y para mirar el histórico de planes guardados, `python .claude/skills/plan-semanal-comidas/scripts/read_plans.py plan/` (ambos necesitan PyYAML). La generación del plan sigue siendo siempre a través de la skill (no automática), para poder ajustarlo antes de comitearlo.
+- `receta-adaptada`: se usa cuando Ricardo pega una receta o dicta una propia. Si viene en otro idioma, la traduce y convierte sus unidades a métrico. Antes de adaptar, comprueba con `uv run python scripts/find_similar.py <borrador.yaml>` si ya hay una receta parecida y propone descartar, añadir como variante o añadir como nueva. Registra cada comprobación en `scripts/similar-log.yaml` y avisa si `--status` recomienda pasar a la fase 2 (embeddings locales). Adapta (si procede, incluida la regionalización de ingredientes poco comunes en España, con un informe aparte para validarla), escala, estima kcal, valora el encaje y crea el fichero.
+- `plan-semanal-comidas`: monta la semana con el desayuno fijo, comida, cena y merienda opcional, respetando los límites de arriba, e intenta incluir cada semana alguna receta que no se haya usado en semanas anteriores. Para leer las recetas usa `uv run python .claude/skills/plan-semanal-comidas/scripts/read_recipes.py recetas/`, y para mirar el histórico de planes guardados, `uv run python .claude/skills/plan-semanal-comidas/scripts/read_plans.py plan/`. La generación del plan sigue siendo siempre a través de la skill (no automática), para poder ajustarlo antes de comitearlo.
 
 Cuando cambie una convención, actualiza a la vez este fichero y la skill afectada para que no se contradigan.
 
@@ -126,13 +128,17 @@ Cuando cambie una convención, actualiza a la vez este fichero y la skill afecta
 
 `scripts/generate_site.py` lee `recetas/*.yaml` y `plan/**/*.yaml` y genera `docs/`: un listado de recetas principales (`docs/index.html`; las variantes solo aparecen al buscar) con buscador en JS por título/tags/momento, una página por receta (`docs/recetas/<slug>.html`), y un histórico de planes semanales (`docs/plan/index.html`, con filtro rápido por año y mes, y `docs/plan/<slug>.html` por semana, enlazando a la receta cuando la comida es `tipo: receta`). Sin backend, sin dependencias externas, todo client-side. Si `plan/` no existe o está vacío, `docs/plan/index.html` se genera igual con un aviso de que no hay planes todavía. El código del generador (nombres, comentarios) está en inglés; el texto que se ve en la página sigue en español, como el resto del contenido del repositorio.
 
-- Un workflow (`.github/workflows/generate-site.yml`) ejecuta `python scripts/generate_site.py` y comitea `docs/` automáticamente en cada push a `main` que toque `recetas/`, `ingredientes/`, `plan/` o `scripts/`. No hace falta regenerarlo a mano salvo para previsualizar en local antes de comitear.
+- Un workflow (`.github/workflows/generate-site.yml`) ejecuta `uv run --locked python scripts/generate_site.py` y comitea `docs/` automáticamente en cada push a `main` que toque `recetas/`, `ingredientes/`, `plan/` o `scripts/`. No hace falta regenerarlo a mano salvo para previsualizar en local antes de comitear.
 - El mismo workflow corre también en los `pull_request` que tocan esas rutas, pero solo genera el sitio (sin comitear ni pushear) para que una receta con un YAML mal formado no se pueda fusionar a `main`. `scripts/generate_site.py` admite `--output <dir>` para generar en un directorio temporal sin tocar `docs/`, que es lo que usa el hook de pre-commit.
-- Hook local de pre-commit (`scripts/pre-commit`, instálalo una vez con `scripts/install-hooks.sh`): antes de comitear, valida que los YAML tocados en `recetas/`, `ingredientes/` o `plan/` sean YAML válido y que `generate_site.py` los procese sin errores. `.git/hooks/` no se versiona, así que cada copia del repositorio necesita ese paso de instalación; el workflow de la PR es la red de seguridad para quien no lo tenga instalado.
+- Hook local de pre-commit (`scripts/pre-commit`, instálalo una vez con `scripts/install-hooks.sh`; necesita `uv`): antes de comitear, valida que los YAML tocados en `recetas/`, `ingredientes/` o `plan/` sean YAML válido y que `generate_site.py` los procese sin errores. `.git/hooks/` no se versiona, así que cada copia del repositorio necesita ese paso de instalación; el workflow de la PR es la red de seguridad para quien no lo tenga instalado.
 - `docs/` es generado; no lo edites a mano. Los estilos y el JS "de verdad" están en `scripts/templates/` (`style.css`, `search.js`, `voice.js`, `plan.js`), que el script solo copia. Las fotos propias de `imagenes/` se copian igual a `docs/assets/imagenes/`.
 - Para publicarlo: activar GitHub Pages en el repo apuntando a la carpeta `/docs` de `main`. El repositorio debe ser público (o tener un plan de pago) para que Pages sea gratuito. El histórico de planes semanales se publica tal cual, igual que las recetas.
 - Modo voz (Web Speech API) en la página de receta, Fase 1 ya implementada: botón "Empezar la receta" dicta los pasos y acepta los comandos "siguiente", "atrás", "repite", "ingredientes" y "para" (con fuzzy matching simple en `scripts/templates/voice.js`). Hay aviso de privacidad fijo (en Chrome el audio va a los servidores de Google) y un fallback de botones "paso anterior/siguiente" siempre visible, que también lee el paso en voz alta, para navegadores sin `SpeechRecognition` o con el micro bloqueado.
 - Previsto para más adelante (Fase 2 del modo voz, cuando Ricardo lo pida): Wake Lock API para mantener la pantalla encendida mientras se escucha, y `processLocally` para reconocimiento on-device cuando el navegador lo soporte. También sigue pendiente, sin relación con la voz: página de ingredientes.
+
+## Entorno de Python
+
+Todos los scripts se ejecutan con `uv run python <script>` desde la raíz del repositorio: uv crea `.venv/` con las dependencias de `pyproject.toml` (solo PyYAML) la primera vez, sin instalar nada a mano. Si añades una dependencia, usa `uv add <paquete>` para que `uv.lock` se actualice y se comitee con el cambio. Los scripts y los ejemplos de las skills no deben llamar a `python`/`python3` ni a `pip` directamente.
 
 ## Cómo trabajar aquí
 

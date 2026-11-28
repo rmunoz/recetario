@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Read every saved weekly plan and print which recipes/dishes were used when.
 
-Usage: python read_plans.py <plan_directory>
+Usage: uv run python .claude/skills/plan-semanal-comidas/scripts/read_plans.py <plan_directory>
 
-Needs PyYAML (pip install pyyaml). Helps the planner avoid repeating a
+Needs PyYAML (declared in pyproject.toml; run it with uv run). Helps the planner avoid repeating a
 recipe and pick something not used in recent weeks, per week, most
 recent first.
 """
@@ -13,7 +13,7 @@ from pathlib import Path
 try:
     import yaml
 except ImportError:
-    print("Missing PyYAML. Install it with: pip install pyyaml", file=sys.stderr)
+    print("Missing PyYAML. Run this script with: uv run python <script>", file=sys.stderr)
     sys.exit(1)
 
 MEALS = ["comida", "merienda", "cena"]

@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Read every .yaml recipe in a directory and print a table.
 
-Usage: python read_recipes.py <recipes_directory>
+Usage: uv run python .claude/skills/plan-semanal-comidas/scripts/read_recipes.py <recipes_directory>
 
-Needs PyYAML (pip install pyyaml). Warns about missing or wrongly
+Needs PyYAML (declared in pyproject.toml; run it with uv run). Warns about missing or wrongly
 typed required fields, so the planner knows which recipes it can
 trust.
 """
@@ -13,7 +13,7 @@ from pathlib import Path
 try:
     import yaml
 except ImportError:
-    print("Missing PyYAML. Install it with: pip install pyyaml", file=sys.stderr)
+    print("Missing PyYAML. Run this script with: uv run python <script>", file=sys.stderr)
     sys.exit(1)
 
 REQUIRED_FIELDS = [

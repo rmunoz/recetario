@@ -26,15 +26,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-
-      - name: Install dependencies
-        run: pip install pyyaml
+      - uses: astral-sh/setup-uv@v5
 
       - name: Generate site
-        run: python scripts/generate_site.py
+        run: uv run --locked python scripts/generate_site.py
 
       - name: Commit and push docs/ if changed
         if: github.event_name == 'push'
