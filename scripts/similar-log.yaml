@@ -22,4 +22,12 @@
 #   - 3 o más falsos positivos
 #   - el repositorio llega a 100 recetas
 #   - más de 1 variante cuya principal no sale en su top 3 (comprobación automática)
-entradas: []
+entradas:
+  - fecha: 2026-11-28
+    candidata: Ensalada de coles de Bruselas con granada y pistachos
+    mejor_coincidencia: coles-de-bruselas-asadas-con-nueces-y-granada
+    puntuacion: 0.26
+    decision: nueva
+    fallo_lexico: false
+    falso_positivo: false
+    nota: comparten coles y granada, pero esta es cruda, con cuscús y menta
