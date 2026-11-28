@@ -63,3 +63,11 @@ entradas:
     fallo_lexico: false
     falso_positivo: false
     nota: nada parecido en el repositorio; solo comparten soja, sésamo y cebolleta
+  - fecha: 2026-11-28
+    candidata: Pollo piccata
+    mejor_coincidencia: tacos-de-pollo-faciles
+    puntuacion: 0.14
+    decision: nueva
+    fallo_lexico: false
+    falso_positivo: false
+    nota: nada parecido en el repositorio; solo comparten el pollo
