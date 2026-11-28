@@ -111,3 +111,11 @@ entradas:
     fallo_lexico: false
     falso_positivo: false
     nota: no hay tartas saladas en el repositorio; solo comparten huevo y queso
+  - fecha: 2026-11-28
+    candidata: Tostada de crema catalana con naranja
+    mejor_coincidencia: lomo-de-salmon-a-la-naranja
+    puntuacion: 0.11
+    decision: nueva
+    fallo_lexico: false
+    falso_positivo: false
+    nota: no hay postres ni tostadas dulces en el repositorio; solo comparten la naranja o el pan

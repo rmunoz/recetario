@@ -1,0 +1,29 @@
+titulo: Tostada de crema catalana con naranja
+tags: [tostada, crema-catalana, naranja, pan, dulce, canela, merienda, rapida]
+raciones: 2
+kcal_racion: 220
+proteina_racion_g: 8
+aceite_cucharillas: 0
+momento: [merienda]
+sodio: bajo
+ingredientes:
+  - grupo: Crema
+    items:
+      - texto: 1 yema de huevo
+      - texto: 150 ml de bebida de soja sin azúcar, en lugar de leche entera
+        ingrediente: leche-soja-sin-azucar
+      - texto: 10 g de azúcar
+      - texto: 1 cucharadita de maicena
+      - texto: 1 rama de canela
+  - grupo: Tostadas
+    items:
+      - texto: 2 rebanadas de pan de 40 g
+      - texto: 1 cucharadita de azúcar, para espolvorear y quemar
+      - texto: 1 naranja de mesa (en lugar de naranja sanguina)
+pasos:
+  - Disolver la maicena en la bebida de soja, fría. Añadir la yema y el azúcar y mezclar bien con unas varillas.
+  - Pasar la mezcla a un cazo, añadir la rama de canela y cocinar a fuego medio sin parar de remover. Cuando empiece a espesar, bajar el fuego y seguir removiendo.
+  - Retirar del fuego cuando la textura sea espesa y se pueda coger con una cuchara. Quitar la canela.
+  - Tostar las rebanadas de pan. Poner encima dos cucharadas de crema a cada una y espolvorear el azúcar. Quemarlo con un soplete, o gratinarlo en el horno bien caliente, hasta que se dore.
+  - Pelar la naranja a vivo y cortarla en rodajas. Servir cada tostada con un par de rodajas.
+fuente: https://elpais.com/gastronomia/recetas/2023-05-23/tostada-de-crema-catalana-con-naranja-sanguina.html
