@@ -17,6 +17,8 @@ Repositorio personal de Ricardo para gestionar recetas, ingredientes y planes se
 │   └── YYYY/semanaXX.yaml    # (opcional) planes semanales guardados
 ├── scripts/
 │   ├── generate_site.py      # genera docs/ a partir de recetas/*.yaml (admite --output para validar sin tocar docs/)
+│   ├── find_similar.py       # busca recetas parecidas a una candidata (ingredientes, título, tags); lo usa receta-adaptada
+│   ├── similar-log.yaml      # registro de las comprobaciones de find_similar; `find_similar.py --status` dice si toca pasar a embeddings (fase 2)
 │   ├── pre-commit            # hook de git: valida los YAML antes de comitear (instalar con install-hooks.sh)
 │   ├── install-hooks.sh      # instala scripts/pre-commit en .git/hooks/
 │   └── templates/            # CSS y JS estáticos que el script copia tal cual
@@ -115,7 +117,7 @@ No inventes un ingrediente nuevo en este directorio por iniciativa propia: lo cr
 
 ## Skills
 
-- `receta-adaptada`: se usa cuando Ricardo pega una receta o dicta una propia. Si viene en otro idioma, la traduce y convierte sus unidades a métrico. Adapta (si procede, incluida la regionalización de ingredientes poco comunes en España, con un informe aparte para validarla), escala, estima kcal, valora el encaje y crea el fichero.
+- `receta-adaptada`: se usa cuando Ricardo pega una receta o dicta una propia. Si viene en otro idioma, la traduce y convierte sus unidades a métrico. Antes de adaptar, comprueba con `python scripts/find_similar.py <borrador.yaml>` (necesita PyYAML) si ya hay una receta parecida y propone descartar, añadir como variante o añadir como nueva. Registra cada comprobación en `scripts/similar-log.yaml` y avisa si `--status` recomienda pasar a la fase 2 (embeddings locales). Adapta (si procede, incluida la regionalización de ingredientes poco comunes en España, con un informe aparte para validarla), escala, estima kcal, valora el encaje y crea el fichero.
 - `plan-semanal-comidas`: monta la semana con el desayuno fijo, comida, cena y merienda opcional, respetando los límites de arriba, e intenta incluir cada semana alguna receta que no se haya usado en semanas anteriores. Para leer las recetas usa `python .claude/skills/plan-semanal-comidas/scripts/read_recipes.py recetas/`, y para mirar el histórico de planes guardados, `python .claude/skills/plan-semanal-comidas/scripts/read_plans.py plan/` (ambos necesitan PyYAML). La generación del plan sigue siendo siempre a través de la skill (no automática), para poder ajustarlo antes de comitearlo.
 
 Cuando cambie una convención, actualiza a la vez este fichero y la skill afectada para que no se contradigan.

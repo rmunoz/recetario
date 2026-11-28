@@ -1,0 +1,25 @@
+# Registro de comprobaciones de recetas parecidas (paso 3 de la skill receta-adaptada).
+#
+# Sirve para decidir cuándo conviene pasar de la búsqueda léxica (scripts/find_similar.py)
+# a embeddings locales (fase 2). Lo rellena la skill al terminar cada comprobación y se
+# comitea junto con la receta (o sin ella, si se descartó). Se evalúa con:
+#
+#   python scripts/find_similar.py --status
+#
+# Cada entrada:
+#   fecha: AAAA-MM-DD
+#   candidata: título o slug de la receta comprobada
+#   mejor_coincidencia: slug de la primera del top 5 (omitir si no había nada)
+#   puntuacion: la del script para esa coincidencia
+#   decision: descartar | variante | nueva
+#   fallo_lexico: true si había una receta parecida por concepto que el script NO puso en
+#                 el top 5 (la vio la skill leyendo recetas o la señaló Ricardo)
+#   falso_positivo: true si el script puntuó alto una receta que en realidad no se parecía
+#   nota: opcional, una línea con el porqué
+#
+# Criterios de la fase 2 (cualquiera basta; las constantes viven en find_similar.py):
+#   - 3 o más fallos léxicos, o más del 15 % de las comprobaciones (desde 10 entradas)
+#   - 3 o más falsos positivos
+#   - el repositorio llega a 100 recetas
+#   - más de 1 variante cuya principal no sale en su top 3 (comprobación automática)
+entradas: []
