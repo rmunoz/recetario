@@ -103,3 +103,11 @@ entradas:
     fallo_lexico: false
     falso_positivo: false
     nota: solo comparten las alubias; no hay ningún plato con salsa carbonara en el repositorio
+  - fecha: 2026-11-28
+    candidata: Flamiche picarda, tarta salada de puerros
+    mejor_coincidencia: tortilla-de-brocoli-y-queso
+    puntuacion: 0.09
+    decision: nueva
+    fallo_lexico: false
+    falso_positivo: false
+    nota: no hay tartas saladas en el repositorio; solo comparten huevo y queso
