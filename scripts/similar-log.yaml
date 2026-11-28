@@ -71,3 +71,11 @@ entradas:
     fallo_lexico: false
     falso_positivo: false
     nota: nada parecido en el repositorio; solo comparten el pollo
+  - fecha: 2026-11-28
+    candidata: Potage Crécy, crema de zanahoria a la francesa
+    mejor_coincidencia: arroz-frito-con-pavo
+    puntuacion: 0.09
+    decision: nueva
+    fallo_lexico: false
+    falso_positivo: false
+    nota: no hay cremas ni sopas de zanahoria en el repositorio
