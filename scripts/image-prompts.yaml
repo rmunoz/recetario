@@ -1,0 +1,58 @@
+# Hand-written image prompts for scripts/generate_image.py, one per recipe slug.
+#
+# Each value describes ONLY the plated dish, in English (the model follows English
+# prompts best), faithful to the recipe: what is really on the plate, in the
+# quantities of a 2-person serving. The script appends the common photo style
+# (see PHOTO_STYLE in generate_image.py). When a recipe has no entry here, the
+# script falls back to an automatic prompt built from title + ingredients, which
+# is less faithful.
+#
+# Keep this file in sync: when a recipe is added, add its prompt here. Tune a
+# prompt after looking at the result and regenerate with --force (and --seed).
+
+albondigas-de-pavo-con-salsa-olla-lenta: "Small turkey meatballs simmered in a rich tomato sauce, served in a shallow white bowl with chopped parsley, overhead view"
+alcachofas-con-tiras-de-jamon: "Braised whole artichoke hearts with soft onion and thin strips of serrano ham, glistening with a little olive oil, in a rustic terracotta dish"
+alubias-carbonara: "A bowl of creamy white beans coated in a glossy egg and pecorino carbonara sauce, with small cubes of serrano ham and freshly ground black pepper"
+arroz-frito-con-pavo: "Chinese-style fried rice in a wok-style skillet with scrambled egg, diced cooked turkey breast, mixed peas carrots and corn, sliced spring onion on top, overhead view"
+bibimbap-en-bandeja: "A rustic baking sheet with bibimbap-style layout: white rice with roasted sweet potato slices, oyster mushrooms, wilted spinach, red onion and two sunny-side-up eggs, red chili sauce and a spoonful of kimchi, top-down view"
+borraja-con-almejas: "Cooked borage stalks and leaves in a light white wine sauce with open clams in their shells and a halved hard-boiled egg, in a wide shallow bowl"
+cobb-salad: "Cobb salad in a wide bowl: romaine lettuce with neat rows of sliced grilled chicken breast, hard-boiled egg, tomato, avocado, serrano ham and chives, light vinaigrette, overhead view"
+col-asada-con-pure-de-manzana-y-salsa-de-mostaza: "A thick roasted white cabbage wedge, charred at the edges, on a pool of smooth apple puree, drizzled with a pale creamy mustard sauce, on a white plate"
+coles-de-bruselas-asadas-con-nueces-y-granada: "Crispy roasted halved Brussels sprouts with chopped walnuts and bright red pomegranate seeds, a few drops of balsamic glaze, on a rustic baking dish"
+coliflor-especiada-con-yogur-y-granada: "Roasted spiced cauliflower florets golden brown on a swirl of white yogurt, topped with pomegranate seeds, sesame seeds and fresh parsley, on a white plate"
+ensalada-de-achicorias-con-pera-queso-azul-y-alino-de-anchoa: "Chicory salad with curly endive and radicchio leaves, thin slices of ripe pear, crumbled blue cheese and pecan halves, light dressing, on a white plate"
+ensalada-de-brocoli-con-jengibre-y-cebolleta: "Bright green blanched broccoli florets dressed with a pale miso-ginger dressing, sliced spring onion and a little grated ginger, in a shallow bowl"
+ensalada-de-col-y-naranja-con-vinagreta-de-tomillo: "Thinly shredded white cabbage with orange segments, toasted nuts and fresh thyme leaves, light vinaigrette, in a white bowl"
+ensalada-de-coles-de-bruselas-con-granada-y-pistachos: "Finely shaved raw Brussels sprouts salad with couscous, sliced spring onion, mint leaves, pomegranate seeds and chopped pistachios, in a bowl"
+ensalada-de-kale-con-vinagreta-de-pasas-encurtidas: "Kale salad with dark green massaged ribbons of kale, plump pickled raisins, toasted walnuts and thin shallot rings, in a large bowl"
+ensalada-de-lombarda-con-manzana-pasas-y-pinones: "Shredded purple cabbage salad with matchsticks of green apple, golden raisins and pine nuts, glistening dressing, in a white bowl"
+ensalada-de-otono-con-manzana-cheddar-y-salvia-crujiente: "Autumn salad of crisp lettuce leaves with sliced apple, small cubes of aged cheddar, chopped parsley and a few crispy fried sage leaves, on a plate"
+ensalada-de-remolacha-manzana-y-zanahoria-con-vinagreta-de-uvas-pasas: "Salad of grated beetroot, grated carrot and red apple matchsticks with raisins, vivid magenta and orange colours, in a shallow bowl"
+ensalada-ilustrada: "Big mixed salad with assorted lettuces, chopped tomatoes, sliced spring onion, sweetcorn, halved hard-boiled eggs and chunks of tuna, in a wide bowl"
+flamiche-picarda: "A golden savory leek tart with a thin flaky crust and a creamy pale green leek filling, one slice cut and lifted, on a wooden board"
+frittata-con-mas-verdura-que-huevo: "A thick vegetable frittata in a cast iron skillet, packed with zucchini, red pepper strips, spinach and basil, lightly golden on top, one wedge cut"
+guiso-de-gambas-y-alubias-al-limon: "A rustic bowl of peeled prawns and white beans stewed with sliced leek in a light lemony broth, lemon wedge and fresh chopped parsley, steam rising"
+gyozas-de-verduras-con-curry-y-leche-de-coco: "Pan-fried vegetable gyozas with golden crisp bottoms, sitting in a creamy yellow coconut curry broth in a wide bowl, sliced spring onion on top"
+judias-verdes-asadas-con-jamon-serrano-y-limon: "Roasted green beans slightly blistered with small cubes of crispy serrano ham and a lemon wedge, on a baking tray"
+judias-verdes-con-tomate: "Stewed green beans in a rich red tomato sauce with soft onion, in a rustic earthenware dish"
+lentejas-rojas-al-curry-con-boniato-y-espinacas: "Orange-yellow red lentil curry with diced sweet potato and wilted spinach, thick and creamy, in a deep bowl with a little fresh chili on top"
+lentejas-vegetarianas: "Spanish-style brown lentil stew with carrot, red pepper and onion in a paprika-tinted broth, in a rustic terracotta bowl"
+noquis-en-bandeja-con-coles-de-bruselas-y-kimchi: "Crisp golden potato gnocchi roasted on a baking sheet with halved Brussels sprouts and red kimchi, topped with fresh dill, white yogurt dill sauce on the side"
+pechuga-de-pavo-asada-marinada-en-kefir: "A roasted turkey breast with golden crispy skin, sliced into thick juicy slices on a wooden board, a few herbs on the side"
+peposo-guiso-toscano-de-ternera-al-vino-blanco: "Tuscan beef stew: tender chunks of beef in a dark glossy peppery sauce, in a rustic cast iron pot, lots of cracked black pepper, no vegetables"
+pita-rellena-de-verduras-y-queso-fundido: "Toasted pita bread cut in half and filled with grilled zucchini, roasted red peppers and melted stretchy cheese, on a plate"
+pollo-en-una-olla-con-acelgas-y-alubias: "One-pot boneless chicken thighs with Swiss chard, white beans and rice, with lime wedges and chopped parsley, in a pot"
+pollo-piccata: "Two golden pan-seared chicken breast cutlets in a glossy lemon and white wine sauce with capers, chopped shallots and fresh parsley, on a white ceramic plate, overhead 45-degree view"
+potage-crecy-crema-de-zanahoria-a-la-francesa: "Smooth bright orange carrot soup in a white bowl with a swirl of white yogurt and snipped chives on top"
+quinoa-con-alubias-y-acelgas-en-una-olla: "A bowl of quinoa with white beans and sauteed Swiss chard, finished with lemon juice, a lemon wedge on the side"
+salmon-con-soja-miel-y-limon: "Two glazed salmon fillets with a shiny sticky soy honey lemon glaze, sesame seeds and chopped chives on top, lemon slices, on a plate"
+salteado-de-col-picante: "Stir-fried shredded white cabbage with mustard seeds, turmeric yellow tinge, dried red chili and grated coconut, in a skillet, a lime wedge on the side"
+saquitos-de-pasta-filo-con-acelga-y-queso-azul: "Golden crispy filo pastry purses tied like little bags, baked, filled with chard and blue cheese, on a baking tray"
+sopa-de-albondigas-italiana: "Italian wedding soup in a bowl: small meatballs, tiny pasta, carrot and green leafy vegetables in a clear golden broth, grated parmesan on top"
+tacos-de-pollo-faciles: "Three small corn tortilla tacos filled with shredded chicken, chopped onion and fresh cilantro, with lime wedges on the side, on a plate"
+tofu-glaseado: "Slices of pan-seared tofu with a dark glossy teriyaki-style glaze and chili flakes, with steamed white rice and blanched green vegetables, spring onion on top"
+tortilla-de-brocoli-y-queso: "A Spanish-style round omelette with chopped broccoli and melted cheese, golden brown, one wedge cut to show the filling, on a plate"
+tortitas-de-queso-cottage: "A short stack of three small fluffy cottage cheese pancakes with fresh fruit on top and on the side, on a white plate"
+tostada-de-crema-catalana-con-naranja: "Two slices of toast topped with thick vanilla custard and a caramelised crackled sugar crust, with orange segments, on a small plate"
+trinxat-de-brocoli-y-acelgas: "Trinxat: rustic pan-fried mash of potato, broccoli and chard formed into a round cake with a golden crust, with small cubes of serrano ham, on a plate"
+yogur-con-frutos-rojos-y-semillas: "A small glass bowl of thick white yogurt topped with a few fresh berries (two blackberries, four blueberries, red currants, two raspberries), a dried fig and a teaspoon of mixed seeds, breakfast, bright morning light"

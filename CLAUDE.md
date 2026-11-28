@@ -19,6 +19,8 @@ Repositorio personal de Ricardo para gestionar recetas, ingredientes y planes se
 ├── uv.lock                   # versiones fijadas; se comitea
 ├── scripts/
 │   ├── generate_site.py      # genera docs/ a partir de recetas/*.yaml (admite --output para validar sin tocar docs/)
+│   ├── generate_image.py     # genera una imagen provisional con IA (local, FLUX schnell) y marca de agua "Generado con IA"; grupo de dependencias `imagenes`
+│   ├── image-prompts.yaml    # un prompt escrito a mano (en inglés) por receta para generate_image.py
 │   ├── find_similar.py       # busca recetas parecidas a una candidata (ingredientes, título, tags); lo usa receta-adaptada
 │   ├── similar-log.yaml      # registro de las comprobaciones de find_similar; `find_similar.py --status` dice si toca pasar a embeddings (fase 2)
 │   ├── pre-commit            # hook de git: valida los YAML antes de comitear (instalar con install-hooks.sh)
@@ -75,7 +77,7 @@ pasos:
   - Mezclar el aliño y masajear la coliflor.
   - Cocinar 30-40 minutos y servir con la salsa de yogur.
 fuente: https://ejemplo.com/receta-original   # opcional en recetas propias
-imagen: imagenes/coliflor-especiada-con-yogur-y-granada.jpg   # opcional; URL externa o ruta en imagenes/; si no hay, se omite la clave
+imagen: imagenes/coliflor-especiada-con-yogur-y-granada.jpg   # opcional; URL externa o ruta en imagenes/; si no hay, se omite la clave. Las imágenes generadas con IA terminan en `-ia` (ver "Imágenes generadas con IA")
 ```
 
 - Obligatorios: `titulo`, `tags`, `raciones`, `kcal_racion`, `proteina_racion_g`, `aceite_cucharillas`, `ingredientes`, `pasos`.
@@ -85,6 +87,22 @@ imagen: imagenes/coliflor-especiada-con-yogur-y-granada.jpg   # opcional; URL ex
 - `ingredientes` puede ser una lista plana o llevar **grupos** cuando la receta tiene partes distintas (relleno y salsa, puré y salsa...): un elemento `grupo: <nombre>` con su lista `items`, que se muestra con un subtítulo en la web. Los ingredientes sueltos y los grupos se pueden mezclar (los sueltos salen sin título), un grupo no puede contener otro grupo y debe tener al menos un ingrediente. Los `pasos` siguen siendo una lista lineal (el modo voz los recorre uno a uno), aunque los ingredientes estén agrupados. No uses líneas tipo `"Relleno:"` como ingrediente.
 
 El esquema completo y un ejemplo están en `.claude/skills/receta-adaptada/references/`.
+
+### Imágenes generadas con IA
+
+Mientras Ricardo no ha hecho la receta y su foto, la web puede mostrar una imagen provisional generada en local con `scripts/generate_image.py` (FLUX schnell a 4 bits con `mflux`, solo Apple Silicon):
+
+```bash
+uv run --group imagenes python scripts/generate_image.py <slug>            # una receta
+uv run --group imagenes python scripts/generate_image.py --missing         # todas las principales sin imagen
+uv run --group imagenes python scripts/generate_image.py <slug> --dry-run  # solo muestra el prompt
+```
+
+- Se guarda como `imagenes/<slug>-ia.jpg`, con la marca "Generado con IA" **dentro de los píxeles**, y se fija `imagen: imagenes/<slug>-ia.jpg` en la receta. El sufijo `-ia` es lo que distingue una imagen generada de una foto real; no hay clave extra en el YAML.
+- El script **nunca sobrescribe** una imagen propia (cualquier `imagen` sin sufijo `-ia`, local o URL). Una imagen `-ia` solo se regenera con `--force`.
+- Cuando Ricardo aporte su foto: guardarla como `imagenes/<slug>.jpg`, cambiar la línea `imagen:` de la receta y borrar `imagenes/<slug>-ia.jpg`.
+- Las imágenes IA son orientativas: pueden no reflejar bien los ingredientes (cantidades, guarniciones, gambas enteras o peladas...). Por eso la marca es obligatoria y las skills no las generan por iniciativa propia, solo si Ricardo lo pide. El prompt de cada receta está escrito a mano en `scripts/image-prompts.yaml` (describe solo el plato emplatado, en inglés, fiel a la receta; el script añade el estilo fotográfico común). **Al añadir una receta nueva, añade también su prompt ahí**; si falta, el script usa uno automático (título + ingredientes) y avisa, pero es bastante menos fiel. Si un resultado no convence, se ajusta el prompt del fichero y se regenera con `--force` (y `--seed` distinto, o `--prompt` puntual).
+- Coste: ~100 s por imagen y toda la memoria de un Mac de 16 GB (cerrar otras aplicaciones). El modelo (~9 GB, copia comunitaria `madroid/flux.1-schnell-mflux-4bit`, Apache 2.0) se descarga la primera vez a `~/.cache/huggingface`, fuera del repositorio.
 
 ### Variantes de una receta
 
@@ -138,7 +156,7 @@ Cuando cambie una convención, actualiza a la vez este fichero y la skill afecta
 
 ## Entorno de Python
 
-Todos los scripts se ejecutan con `uv run python <script>` desde la raíz del repositorio: uv crea `.venv/` con las dependencias de `pyproject.toml` (solo PyYAML) la primera vez, sin instalar nada a mano. Si añades una dependencia, usa `uv add <paquete>` para que `uv.lock` se actualice y se comitee con el cambio. Los scripts y los ejemplos de las skills no deben llamar a `python`/`python3` ni a `pip` directamente.
+Todos los scripts se ejecutan con `uv run python <script>` desde la raíz del repositorio: uv crea `.venv/` con las dependencias de `pyproject.toml` (solo PyYAML) la primera vez, sin instalar nada a mano. Si añades una dependencia, usa `uv add <paquete>` para que `uv.lock` se actualice y se comitee con el cambio. Los scripts y los ejemplos de las skills no deben llamar a `python`/`python3` ni a `pip` directamente. Las dependencias pesadas y solo de Mac de `generate_image.py` (`mflux`, `pillow`) están en el grupo opcional `imagenes` de `pyproject.toml` (fijadas en `uv.lock`): no es un grupo por defecto, así que el workflow y el hook no lo instalan; para ese script se usa `uv run --group imagenes python scripts/generate_image.py`.
 
 ## Cómo trabajar aquí
 

@@ -10,3 +10,9 @@ dependencies = [
 [tool.uv]
 # Solo gestiona el entorno de los scripts; no es un paquete instalable.
 package = false
+
+[dependency-groups]
+imagenes = [
+    "mflux>=0.24.0",
+    "pillow>=13.0.0",
+]
