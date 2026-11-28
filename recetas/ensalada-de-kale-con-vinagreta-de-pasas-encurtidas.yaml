@@ -1,0 +1,34 @@
+titulo: Ensalada de kale con vinagreta de pasas encurtidas
+tags: [kale, col, ensalada, verdura, guarnicion, vegetariana, nueces, uvas-pasas, horno, otono]
+raciones: 2
+kcal_racion: 180
+proteina_racion_g: 5
+aceite_cucharillas: 1
+momento: [guarnicion, comida, cena]
+sodio: bajo
+ingredientes:
+  - grupo: Vinagreta
+    items:
+      - texto: 1 cucharadita de aceite de oliva virgen extra
+        ingrediente: aceite-oliva
+      - texto: 30 ml de vinagre de vino tinto o blanco
+        ingrediente: vinagre
+      - texto: 1 cucharada de agua
+      - texto: 1 cucharadita de miel o sirope de arce
+      - texto: ½ chalota pequeña (unos 15 g), en láminas finas
+      - texto: 25 g de pasas, mejor sultanas
+      - texto: sal y pimienta
+  - grupo: Ensalada
+    items:
+      - texto: 20 g de nueces
+      - texto: 170 g de kale (col rizada o col negra toscana), sin los tallos duros y en tiras finas (o, como alternativa, hoja de acelga muy fina o escaldada 30 segundos, con menos masaje)
+pasos:
+  - Encender el horno a 180°C.
+  - Batir en un cuenco el aceite, el vinagre, el agua y la miel hasta que quede ligado.
+  - Poner la chalota en un colador y aclararla bien con agua fría para que pique menos; escurrirla y echarla al cuenco.
+  - Añadir las pasas, salpimentar y remover. Dejar macerar mientras se prepara el resto.
+  - Extender las nueces en una bandeja pequeña y tostarlas entre 7 y 10 minutos, moviendo la bandeja a la mitad, hasta que huelan y se doren. Salar ligeramente, dejar templar unos minutos y trocear si están enteras.
+  - Poner el kale en un bol grande y masajearlo con las manos hasta que se ablande y quede algo lacio.
+  - Si se quiere adelantar, la vinagreta y el kale se guardan por separado tapados en la nevera hasta dos días, y las nueces en un recipiente hermético a temperatura ambiente.
+  - Al servir, aliñar el kale con la vinagreta, mezclar bien y rectificar de sal y pimienta. Añadir las nueces justo antes de llevar a la mesa y volver a mezclar.
+fuente: https://cooking.nytimes.com/recipes/762981191-kale-salad-with-pickled-raisin-vinaigrette

@@ -31,3 +31,11 @@ entradas:
     fallo_lexico: false
     falso_positivo: false
     nota: comparten coles y granada, pero esta es cruda, con cuscús y menta
+  - fecha: 2026-11-28
+    candidata: Ensalada de kale con vinagreta de pasas encurtidas
+    mejor_coincidencia: ensalada-de-remolacha-manzana-y-zanahoria-con-vinagreta-de-uvas-pasas
+    puntuacion: 0.22
+    decision: nueva
+    fallo_lexico: false
+    falso_positivo: false
+    nota: solo comparten la vinagreta con pasas; la base (kale crudo masajeado y nueces) es distinta
