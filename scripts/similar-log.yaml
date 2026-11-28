@@ -47,3 +47,11 @@ entradas:
     fallo_lexico: false
     falso_positivo: false
     nota: solo comparten ingredientes sueltos (manzana, mostaza, limón); el plato es distinto
+  - fecha: 2026-11-28
+    candidata: Ensalada de achicorias con pera, queso azul y aliño secreto de anchoa
+    mejor_coincidencia: ensalada-de-otono-con-manzana-cheddar-y-salvia-crujiente
+    puntuacion: 0.21
+    decision: nueva
+    fallo_lexico: false
+    falso_positivo: false
+    nota: comparten solo ingredientes sueltos del aliño (mostaza, limón, miel, chalota); base, fruta y queso distintos
