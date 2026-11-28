@@ -1,0 +1,44 @@
+titulo: Sopa de albóndigas italiana (Italian wedding soup)
+tags: [sopa, albondigas, ternera, cerdo, espinacas, pasta, plato-principal, italiana, una-olla, parmesano]
+raciones: 2
+kcal_racion: 334
+proteina_racion_g: 27
+aceite_cucharillas: 1
+momento: [comida, cena]
+sodio: alto
+ingredientes:
+  - grupo: Albóndigas
+    items:
+      - texto: 75 g de ternera picada magra
+      - texto: 75 g de lomo de cerdo picado (magro)
+      - texto: 1 huevo
+      - texto: 20 g de pan rallado (unas 3 cucharadas)
+      - texto: 10 g de parmesano rallado
+      - texto: 1 cucharada de perejil fresco picado
+      - texto: 1 diente de ajo grande, picado
+      - texto: ½ cucharadita de orégano seco
+      - texto: ¼ de cucharadita de sal fina
+      - texto: 1 pizca de pimienta negra
+  - grupo: Sopa
+    items:
+      - texto: 1 cucharilla de aceite de oliva
+        ingrediente: aceite-oliva
+      - texto: 80 g de cebolla (media pequeña), picada
+      - texto: 85 g de zanahoria (1 grande), en dados
+      - texto: 55 g de apio (1 rama grande), en dados
+      - texto: 1 diente de ajo grande, picado
+      - texto: sal y pimienta negra
+      - texto: 700 ml de caldo de pollo bajo en sal, y algo más si hace falta
+      - texto: 30 g de pasta pequeña para sopa (estrellitas, fideos cortos u orzo)
+      - texto: 30 g de espinacas baby
+  - grupo: Para servir
+    items:
+      - texto: 5 g de parmesano rallado
+pasos:
+  - Preparar las albóndigas. Batir ligeramente el huevo con un tenedor en un bol grande. Añadir las dos carnes, el pan rallado, el parmesano, el perejil, el ajo, el orégano, la sal y la pimienta, y mezclar con suavidad pero bien hasta que se integre todo.
+  - Con las manos húmedas con un poco de agua, formar bolitas pequeñas de 2,5 cm (con una cucharadita colmada de masa cada una) y dejarlas en un plato. Salen unas 30.
+  - Calentar el aceite en una olla grande antiadherente a fuego medio. Cuando esté caliente, dorar las albóndigas en 2 tandas, dándoles la vuelta de vez en cuando, hasta que estén casi doradas por todos lados, de 3 a 4 minutos. Pasarlas a un plato con papel de cocina.
+  - En la misma olla, sofreír la cebolla, la zanahoria y el apio, removiendo de vez en cuando, unos 10 minutos, hasta que estén tiernos pero algo crujientes (si se pega, un chorrito de caldo). Añadir el ajo, una pizca de sal y pimienta y cocinar 1 minuto, hasta que huela bien.
+  - Devolver las albóndigas a la olla, verter el caldo y llevar a ebullición suave a fuego medio-alto. Añadir la pasta, bajar el fuego y cocer unos 10 minutos, removiendo de vez en cuando, hasta que la pasta esté tierna.
+  - Apagar el fuego y añadir las espinacas, removiendo hasta que se ablanden. Probar y rectificar de sal y pimienta (el caldo debe quedar agradablemente salado). Servir caliente con el parmesano por encima. La pasta sigue absorbiendo caldo al reposar, así que al recalentar quizá haya que añadir más.
+fuente: https://cooking.nytimes.com/recipes/1024492-italian-wedding-soup
