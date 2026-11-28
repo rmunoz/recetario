@@ -1,0 +1,35 @@
+titulo: Bibimbap en bandeja
+tags: [bibimbap, arroz, huevo, boniato, setas, espinacas, plato-principal, vegetariana, horno, bandeja, picante, coreana]
+raciones: 2
+kcal_racion: 361
+proteina_racion_g: 14
+aceite_cucharillas: 2
+momento: [comida]
+sodio: alto
+ingredientes:
+  - grupo: Verduras asadas
+    items:
+      - texto: 85 g de setas de ostra, en trozos del tamaño de un bocado
+      - texto: 90 g de boniato (medio pequeño), con piel bien lavada y en medias lunas finas
+      - texto: ½ cebolla roja pequeña (unos 80 g), en medias lunas finas
+      - texto: 80 g de espinacas frescas
+      - texto: 1 cucharilla de aceite de oliva
+        ingrediente: aceite-oliva
+      - texto: sal
+      - texto: pimienta negra
+  - grupo: Arroz y huevos
+    items:
+      - texto: 250 g de arroz blanco de grano medio cocido, mejor del día anterior y frío (unos 85 g en crudo)
+      - texto: 2 huevos
+  - grupo: Para servir
+    items:
+      - texto: 1 cucharilla de aceite de sésamo tostado
+      - texto: 1 cucharadita de concentrado de tomate, ½ cucharadita de pimentón picante y 1 cucharadita de salsa de soja, mezclados con un chorrito de agua (salsa picante que sustituye al gochujang)
+      - texto: 50 g de kimchi (opcional)
+pasos:
+  - Colocar una rejilla en el tercio superior del horno y otra en el inferior y precalentar a 230°C.
+  - En una bandeja grande, disponer las setas, el boniato y la cebolla en tres zonas separadas, dejando hueco para las espinacas. Rociar con la cucharilla de aceite de oliva, sazonar y mezclar cada verdura por separado para que no se mezclen. Dejar espacio entre las piezas, porque deben dorarse y no cocerse al vapor. Hornear en la rejilla superior de 20 a 25 minutos, hasta que el boniato esté tierno y la cebolla y las setas algo caramelizadas. Añadir las espinacas en el hueco a los 15 minutos, sazonadas con sal y pimienta, para que se hagan sin quemarse.
+  - Mientras tanto, meter otra bandeja en la rejilla inferior para que se caliente. En los últimos 5 minutos de las verduras, sacarla y forrarla con papel de horno en lugar de aceite. Extender el arroz sobre una mitad y cascar los huevos en la otra. Volver a meterla al horno de 3 a 6 minutos, hasta que las claras cuajen y las yemas queden líquidas (vigilar, el tiempo depende del horno).
+  - Repartir el arroz en dos cuencos y colocar encima las verduras en montoncitos. Deslizar los huevos con una espátula sobre las verduras.
+  - Rociar cada cuenco con media cucharilla de aceite de sésamo y añadir la mitad de la salsa picante (más pimentón si se quiere más fuerte). Mezclar todo bien con cuchara o palillos antes de comer y servir el kimchi al lado, si se desea.
+fuente: https://cooking.nytimes.com/recipes/1022131-sheet-pan-bibimbap
