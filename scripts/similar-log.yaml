@@ -95,3 +95,11 @@ entradas:
     fallo_lexico: false
     falso_positivo: false
     nota: comparten la col, pero esta lleva naranja, frutos secos garrapiñados y vinagreta de tomillo
+  - fecha: 2026-11-28
+    candidata: Alubias carbonara
+    mejor_coincidencia: quinoa-con-alubias-y-acelgas-en-una-olla
+    puntuacion: 0.14
+    decision: nueva
+    fallo_lexico: false
+    falso_positivo: false
+    nota: solo comparten las alubias; no hay ningún plato con salsa carbonara en el repositorio
