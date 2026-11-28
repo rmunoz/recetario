@@ -119,3 +119,11 @@ entradas:
     fallo_lexico: false
     falso_positivo: false
     nota: no hay postres ni tostadas dulces en el repositorio; solo comparten la naranja o el pan
+  - fecha: 2026-11-28
+    candidata: Cobb salad
+    mejor_coincidencia: ensalada-ilustrada
+    puntuacion: 0.14
+    decision: nueva
+    fallo_lexico: false
+    falso_positivo: false
+    nota: comparten lechuga, huevo y tomate, pero la ilustrada lleva atún y maíz, y esta pollo, aguacate y jamón
