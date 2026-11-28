@@ -1,0 +1,33 @@
+titulo: Ñoquis en bandeja con coles de Bruselas y kimchi
+tags: [noquis, coles-de-bruselas, kimchi, plato-principal, vegetariana, horno, bandeja, yogur, eneldo]
+raciones: 2
+kcal_racion: 320
+proteina_racion_g: 14
+aceite_cucharillas: 1.5
+momento: [comida, cena]
+sodio: alto
+ingredientes:
+  - grupo: En la bandeja
+    items:
+      - texto: 225 g de coles de Bruselas, limpias y cortadas por la mitad
+      - texto: 120 g de kimchi de col
+      - texto: 1½ cucharillas de aceite de oliva virgen extra
+        ingrediente: aceite-oliva
+      - texto: pimienta negra
+      - texto: 250 g de ñoquis de patata (de los refrigerados o congelados, sin cocer ni descongelar)
+      - texto: ½ limón, para servir
+      - texto: eneldo fresco picado, para servir
+  - grupo: Salsa de eneldo
+    items:
+      - texto: 100 g de yogur griego 0 % (alto en proteína)
+      - texto: 1 cucharada de eneldo fresco picado
+      - texto: ½ cucharadita de zumo de limón
+      - texto: 1 pizca de sal
+pasos:
+  - Colocar la rejilla en la parte baja del horno y precalentar a 200°C.
+  - Poner las coles de Bruselas y el kimchi en una bandeja con borde, con el poco jugo que suelte (aporta mucho sabor). Añadir una cucharilla de aceite y pimienta, mezclar bien y meter la bandeja al horno. No hace falta sal, el kimchi ya lleva.
+  - Mientras tanto, mezclar en un bol el yogur con el eneldo, el zumo de limón y la sal. Si queda demasiado espeso, aclarar con una cucharada de agua hasta una textura de nata líquida.
+  - Pasados 15 minutos, sacar la bandeja, repartir los ñoquis por encima, añadir la media cucharilla de aceite restante y remover con una espátula para que todo quede mezclado. Devolver al horno.
+  - Asar entre 20 y 25 minutos más, sin remover, hasta que las coles estén tiernas y los ñoquis hinchados y dorados.
+  - Servir con el eneldo fresco por encima, un chorro de limón y la salsa de yogur aparte.
+fuente: https://cooking.nytimes.com/recipes/1021946-sheet-pan-pierogies-with-brussels-sprouts-and-kimchi
