@@ -1,0 +1,22 @@
+titulo: Judías verdes asadas con jamón serrano y limón
+tags: [judias-verdes, verdura, guarnicion, jamon-serrano, limon, horno, sin-gluten]
+raciones: 2
+kcal_racion: 98
+proteina_racion_g: 6
+aceite_cucharillas: 1
+momento: [guarnicion, cena]
+sodio: alto
+ingredientes:
+  - texto: 280 g de judías verdes frescas, limpias
+  - texto: 25 g de taquitos de jamón serrano
+  - texto: 1 cucharilla de aceite de oliva
+    ingrediente: aceite-oliva
+  - texto: sal, solo si hace falta al final (el jamón ya es salado)
+  - texto: ¼ de cucharadita de pimienta negra
+  - texto: ½ limón (la ralladura de la piel y el zumo)
+pasos:
+  - Precalentar el horno a 200°C con la rejilla en el tercio superior.
+  - Poner las judías en una bandeja, rociar con el aceite y espolvorear con la pimienta. Mezclar bien con las manos y extender en una sola capa.
+  - Asar 10 minutos, añadir entonces los taquitos de jamón (así no se queman), remover y seguir otros 5 a 10 minutos, hasta que las judías estén al punto que se prefiera.
+  - Rociar con el zumo de limón, probar y rectificar de sal, mezclar y pasar a una fuente. Servir caliente o templado con la ralladura de limón por encima.
+fuente: https://cooking.nytimes.com/recipes/1020573-roasted-green-beans-with-pancetta-and-lemon-zest
