@@ -87,3 +87,11 @@ entradas:
     fallo_lexico: false
     falso_positivo: false
     nota: comparten el brócoli, pero es un puré de patata y verdura dorado en sartén, no una tortilla
+  - fecha: 2026-11-28
+    candidata: Ensalada de col y naranja con vinagreta de tomillo
+    mejor_coincidencia: ensalada-simple-de-col
+    puntuacion: 0.20
+    decision: nueva
+    fallo_lexico: false
+    falso_positivo: false
+    nota: comparten la col, pero esta lleva naranja, frutos secos garrapiñados y vinagreta de tomillo
