@@ -127,3 +127,11 @@ entradas:
     fallo_lexico: false
     falso_positivo: false
     nota: comparten lechuga, huevo y tomate, pero la ilustrada lleva atún y maíz, y esta pollo, aguacate y jamón
+  - fecha: 2026-11-29
+    candidata: Linguine con ajo y limón
+    mejor_coincidencia: salmon-con-soja-miel-y-limon
+    puntuacion: 0.10
+    decision: nueva
+    fallo_lexico: false
+    falso_positivo: false
+    nota: no hay otra receta de pasta con salsa de limón; solo comparten el limón
