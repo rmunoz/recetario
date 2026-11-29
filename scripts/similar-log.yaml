@@ -143,3 +143,11 @@ entradas:
     fallo_lexico: false
     falso_positivo: false
     nota: solo comparten pollo; el resto de recetas de pollo son de otra cocina y técnica
+  - fecha: 2026-11-29
+    candidata: Lentejas francesas con ajo y tomillo
+    mejor_coincidencia: lentejas-vegetarianas
+    puntuacion: 0.27
+    decision: descartar
+    fallo_lexico: false
+    falso_positivo: false
+    nota: Ricardo prefiere quedarse con las lentejas vegetarianas, que ya cubren el plato de lentejas
