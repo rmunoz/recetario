@@ -1,0 +1,29 @@
+titulo: Pollo a las tres tazas
+tags: [pollo, muslo-de-pollo, jengibre, ajo, albahaca, salteado, sarten, asiatica, alta-en-proteina]
+raciones: 2
+kcal_racion: 335
+proteina_racion_g: 40
+aceite_cucharillas: 1
+momento: [comida, cena]
+sodio: alto
+ingredientes:
+  - texto: 400 g de muslos de pollo deshuesados y sin piel, en trozos de bocado
+  - texto: 1 cucharilla de aceite de sésamo tostado
+  - texto: 1 trozo de jengibre fresco de unos 3 cm, pelado y en rodajas finas (6 rodajas)
+  - texto: 6 dientes de ajo pelados
+  - texto: 2 cebolletas en trozos de 2-3 cm
+  - texto: 1-2 guindillas secas (o ½ cucharadita de guindilla en copos)
+  - texto: 1 cucharadita de azúcar moreno
+  - texto: 60 ml de jerez seco (sustituye al vino de arroz)
+  - texto: 30 ml de salsa de soja (2 cucharadas)
+    ingrediente: salsa-soja
+  - texto: 1 taza generosa de hojas de albahaca fresca (sustituye a la albahaca tailandesa)
+pasos:
+  - Calentar a fuego fuerte un wok o una sartén grande antiadherente con la mitad del aceite de sésamo. Cuando esté caliente, echar el jengibre, el ajo, la cebolleta y la guindilla y saltear unos 2 minutos, hasta que desprendan aroma.
+  - Apartar los aromáticos hacia los bordes, poner el resto del aceite en el centro y dejar que se caliente un momento.
+  - Añadir el pollo y dorarlo removiendo de vez en cuando, durante 5-7 minutos, hasta que tenga color y los bordes queden crujientes.
+  - Incorporar el azúcar y mezclar. Verter el jerez y la salsa de soja y esperar a que arranque el hervor.
+  - Bajar el fuego y cocer unos 15 minutos, hasta que la salsa se reduzca y quede espesa y pegajosa.
+  - Apagar el fuego, echar la albahaca y remover para que se marchite con el calor. Servir enseguida; combina bien con arroz blanco (no incluido en las cifras).
+fuente: https://cooking.nytimes.com/recipes/1017456-three-cup-chicken
+imagen: imagenes/pollo-a-las-tres-tazas-ia.jpg

@@ -135,3 +135,11 @@ entradas:
     fallo_lexico: false
     falso_positivo: false
     nota: no hay otra receta de pasta con salsa de limón; solo comparten el limón
+  - fecha: 2026-11-29
+    candidata: Pollo a las tres tazas
+    mejor_coincidencia: pollo-piccata
+    puntuacion: 0.14
+    decision: nueva
+    fallo_lexico: false
+    falso_positivo: false
+    nota: solo comparten pollo; el resto de recetas de pollo son de otra cocina y técnica
