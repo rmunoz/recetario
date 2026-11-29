@@ -151,3 +151,11 @@ entradas:
     fallo_lexico: false
     falso_positivo: false
     nota: Ricardo prefiere quedarse con las lentejas vegetarianas, que ya cubren el plato de lentejas
+  - fecha: 2026-11-29
+    candidata: Gambas al ajillo con garbanzos crujientes
+    mejor_coincidencia: guiso-de-gambas-y-alubias-al-limon
+    puntuacion: 0.15
+    decision: nueva
+    fallo_lexico: false
+    falso_positivo: false
+    nota: comparten gambas, legumbre, pimentón y limón, pero esta es salteada con garbanzos crujientes y vino, sin caldo; el guiso es de olla con puerro y alubias
