@@ -1,0 +1,37 @@
+titulo: Burritos de alubias y queso
+tags: [burrito, alubias, queso, mexicana, tex-mex, plato-principal, sarten, vegetariana]
+raciones: 2
+kcal_racion: 405
+proteina_racion_g: 24
+aceite_cucharillas: 1
+momento: [comida, cena]
+sodio: alto
+ingredientes:
+  - grupo: Relleno de alubias
+    items:
+      - texto: 1 cucharilla de aceite de oliva
+        ingrediente: aceite-oliva
+      - texto: 30 g de cebolla picada fina
+      - texto: 30 g de pimiento verde picado fino
+      - texto: 1 diente de ajo picado
+      - texto: 175 g de alubias pintas cocidas, escurridas (algo menos de ⅔ de un bote de 400 g), guardando 40 ml del líquido del bote
+      - texto: 3 cucharadas de pico de gallo o salsa mexicana suave (45 g)
+      - texto: 1 pizca de pimentón ahumado (⅛ de cucharadita)
+      - texto: 40 ml de agua
+      - texto: sal y pimienta negra
+  - grupo: Para montar
+    items:
+      - texto: 2 tortillas de trigo grandes (25 cm, unos 60 g cada una)
+      - texto: 60 g de queso rallado light (tipo emmental o mozzarella light)
+  - grupo: Para servir
+    items:
+      - texto: 100 g de yogur griego 0 % (en lugar de la nata agria)
+      - texto: salsa picante al gusto
+pasos:
+  - Calentar la cucharilla de aceite en una sartén antiadherente grande a fuego medio. Sofreír la cebolla y el pimiento con un poco de sal y pimienta unos 8 minutos, hasta que estén tiernos y con algo de color. Añadir el ajo y dejarlo 1 minuto.
+  - Incorporar las alubias, el pico de gallo, el pimentón, el líquido guardado y los 40 ml de agua. Llevar a un hervor suave y cocinar unos 8 minutos, aplastando las alubias con un tenedor o un machacador de vez en cuando, hasta que se evapore el líquido y quede un puré espeso. Rectificar de sal y pasarlo a un bol (con cuidado, que las alubias de bote ya llevan sal). Limpiar la sartén con papel de cocina.
+  - Repartir el puré de alubias entre las dos tortillas, extendiéndolo por el centro, y cubrir cada una con 30 g de queso. Doblar hacia dentro los dos lados, subir el borde de abajo sobre el relleno y enrollar bien apretado.
+  - Calentar la sartén limpia, sin aceite, a fuego medio. Dorar los burritos con el cierre hacia abajo, dándoles la vuelta de vez en cuando, de 3 a 5 minutos, hasta que estén dorados por fuera y el queso se haya fundido.
+  - Servir calientes, con el yogur griego y la salsa picante al lado.
+fuente: https://cooking.nytimes.com/recipes/1022532-bean-and-cheese-burritos
+imagen: imagenes/burritos-de-alubias-y-queso-ia.jpg

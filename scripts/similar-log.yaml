@@ -159,3 +159,11 @@ entradas:
     fallo_lexico: false
     falso_positivo: false
     nota: comparten gambas, legumbre, pimentón y limón, pero esta es salteada con garbanzos crujientes y vino, sin caldo; el guiso es de olla con puerro y alubias
+  - fecha: 2026-11-30
+    candidata: Burritos de alubias y queso
+    mejor_coincidencia: alubias-carbonara
+    puntuacion: 0.11
+    decision: nueva
+    fallo_lexico: false
+    falso_positivo: false
+    nota: nada parecido; tacos-de-pollo-faciles comparte tortilla y pico de gallo pero es otro plato
