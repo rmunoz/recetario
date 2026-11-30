@@ -1,0 +1,40 @@
+titulo: Cazuela de arroz con pollo y champiñones
+tags: [pollo, arroz, champinones, horno, plato-principal, una-fuente, alta-en-proteina]
+raciones: 2
+kcal_racion: 520
+proteina_racion_g: 43
+aceite_cucharillas: 1
+momento: [comida]
+sodio: medio
+ingredientes:
+  - grupo: Pollo
+    items:
+      - texto: 350 g de muslos de pollo deshuesados y sin piel (unos 4 pequeños), quitando la grasa visible
+      - texto: 1 cucharilla de aceite de oliva
+        ingrediente: aceite-oliva
+      - texto: ½ cucharadita de pimentón dulce
+      - texto: ¼ de cucharadita de cebolla en polvo
+      - texto: ¼ de cucharadita de ajo en polvo
+      - texto: ¼ de cucharadita de tomillo seco
+      - texto: ¼ de cucharadita de pimienta negra
+      - texto: ½ cucharadita de sal fina
+  - grupo: Arroz y verduras
+    items:
+      - texto: 170 g de champiñones laminados
+      - texto: ½ cebolla (unos 80 g), picada
+      - texto: 1 rama de apio (unos 40 g), picada
+      - texto: ½ pimiento verde grande (unos 80 g), picado
+      - texto: 1 diente de ajo picado
+      - texto: 120 g de arroz de grano largo, lavado hasta que el agua salga clara
+      - texto: 300 ml de caldo de pollo bajo en sal
+  - texto: 1 cucharada de perejil picado
+pasos:
+  - Encender el horno a 180 °C. Forrar con papel de horno una fuente de unos 20 × 20 cm, sin engrasarla.
+  - En un bol grande, mezclar la cucharilla de aceite con el pimentón, la cebolla en polvo, el ajo en polvo, el tomillo, la pimienta y la sal hasta que quede una pasta. Añadir el pollo y darle vueltas hasta que quede bien cubierto.
+  - Calentar a fuego medio una sartén grande y pesada, antiadherente. Dorar el pollo en dos tandas, de 3 a 5 minutos por cada lado, hasta que se despegue solo del fondo. Pasarlo a un plato.
+  - En la misma sartén, sin añadir más grasa, cocinar los champiñones unos 12 minutos, removiendo de vez en cuando, hasta que suelten el agua y empiecen a dorarse (si se pegan, un chorrito de agua). Añadir la cebolla, el apio, el pimiento y una pizca de sal, y cocinar unos 5 minutos más, hasta que la cebolla se ablande. Echar el ajo y remover 30 segundos.
+  - Incorporar el arroz lavado y removerlo 30 segundos para que se impregne. Verter el caldo, llevarlo a ebullición a fuego medio-alto, bajar el fuego al mínimo y dejar cocer unos 5 minutos. Probar y rectificar de sal si hace falta.
+  - Pasar el arroz con cuidado a la fuente y colocar encima el pollo con sus jugos. Tapar bien con papel de aluminio y hornear de 40 a 50 minutos, hasta que el arroz esté tierno y el pollo bien hecho. A los 30 minutos, levantar el papel con cuidado para mirar; si el arroz sigue duro y no queda líquido, añadir unas cucharadas de agua o caldo, volver a tapar y seguir horneando.
+  - Soltar el arroz con un tenedor y servir con el perejil por encima.
+fuente: https://cooking.nytimes.com/recipes/793824436-chicken-and-mushroom-rice-casserole
+imagen: imagenes/cazuela-de-arroz-con-pollo-y-champinones-ia.jpg

@@ -167,3 +167,11 @@ entradas:
     fallo_lexico: false
     falso_positivo: false
     nota: nada parecido; tacos-de-pollo-faciles comparte tortilla y pico de gallo pero es otro plato
+  - fecha: 2026-11-30
+    candidata: Cazuela de arroz con pollo y champiñones
+    mejor_coincidencia: pollo-en-una-olla-con-acelgas-y-alubias
+    puntuacion: 0.18
+    decision: nueva
+    fallo_lexico: false
+    falso_positivo: false
+    nota: comparten pollo, muslos y arroz de acompañamiento, pero esta es un arroz horneado con champiñones, no un guiso de olla
