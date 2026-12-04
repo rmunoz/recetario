@@ -175,3 +175,11 @@ entradas:
     fallo_lexico: false
     falso_positivo: false
     nota: comparten pollo, muslos y arroz de acompañamiento, pero esta es un arroz horneado con champiñones, no un guiso de olla
+  - fecha: 2026-12-04
+    candidata: Chips de lentejas con salsa de yogur y limón
+    mejor_coincidencia: lentejas-vegetarianas
+    puntuacion: 0.19
+    decision: nueva
+    fallo_lexico: false
+    falso_positivo: false
+    nota: solo comparten lentejas; esta es un aperitivo horneado

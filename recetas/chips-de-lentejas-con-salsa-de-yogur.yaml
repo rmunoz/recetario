@@ -1,0 +1,35 @@
+titulo: Chips de lentejas con salsa de yogur y limón
+tags: [lentejas, legumbres, aperitivo, merienda, horno, vegetariana, alta-proteina]
+raciones: 4
+kcal_racion: 200
+proteina_racion_g: 16
+aceite_cucharillas: 1.5
+momento: [merienda]
+sodio: medio
+ingredientes:
+  - grupo: Chips
+    items:
+      - texto: 150 g de lenteja roja pelada
+      - texto: 250 ml de agua
+      - texto: 2 cucharadas de levadura nutricional
+      - texto: 1 cucharadita de pimentón
+      - texto: 1 cucharadita de ajo en polvo
+      - texto: 1 cucharadita de sal
+      - texto: 1½ cucharaditas de aceite de oliva
+        ingrediente: aceite-oliva
+  - grupo: Salsa
+    items:
+      - texto: 2 yogures griegos 0 % (altos en proteína, unos 250 g)
+      - texto: 1 cucharada de zumo de limón
+      - texto: Pimienta negra al gusto
+      - texto: Una pizca de sal
+pasos:
+  - Lavar bien las lentejas bajo el grifo.
+  - Cocerlas en el agua unos 10 minutos, vigilando al final para que no se agarren, hasta que estén tiernas y casi sin líquido.
+  - Pasarlas a un bol con la levadura nutricional, el pimentón, el ajo en polvo, la sal y el aceite.
+  - Triturar con la batidora de mano hasta tener una masa lisa, añadiendo un chorrito de agua si queda seca. Debe quedar blanda y elástica, sin pegarse a las manos.
+  - Encender el horno a 180°C y preparar la bandeja con papel de horno.
+  - Hacer bolitas pequeñas y aplastarlas sobre el papel, cubiertas con otro trozo de papel, en unos 20 discos lo más finos posible.
+  - Hornear unos 20 minutos, hasta que estén crujientes, vigilando los últimos minutos para que no se tuesten de más.
+  - Mientras, mezclar el yogur con el limón, la pimienta y la sal, y servir como salsa para mojar.
+fuente: https://youtu.be/gLAKdTiQRwI
