@@ -215,3 +215,11 @@ entradas:
     fallo_lexico: false
     falso_positivo: false
     nota: comparten almejas y vino blanco, pero esta es un plato de pasta
+  - fecha: 2026-12-08
+    candidata: Pescado blanco con aceite de cebolleta
+    mejor_coincidencia: pescado-blanco-con-soja-y-tirabeques
+    puntuacion: 0.27
+    decision: descartar
+    fallo_lexico: false
+    falso_positivo: false
+    nota: descartada porque la adaptación de aceite cambia demasiado el plato
