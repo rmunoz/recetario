@@ -247,3 +247,11 @@ entradas:
     fallo_lexico: false
     falso_positivo: false
     nota: nada parecido
+  - fecha: 2026-12-08
+    candidata: Biryani de ternera picada con raita de comino
+    mejor_coincidencia: kebab-de-ternera-con-yogur-y-pepino
+    puntuacion: 0.16
+    decision: nueva
+    fallo_lexico: false
+    falso_positivo: false
+    nota: nada parecido; solo comparten la ternera picada y el yogur

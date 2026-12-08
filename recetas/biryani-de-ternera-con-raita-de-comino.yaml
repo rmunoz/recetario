@@ -1,0 +1,51 @@
+titulo: Biryani de ternera picada con raita de comino
+tags: [arroz, ternera, carne-roja, india, especias, yogur, plato-unico, alta-en-proteina]
+raciones: 2
+kcal_racion: 495
+proteina_racion_g: 40
+aceite_cucharillas: 2
+momento: [comida]
+sodio: medio
+ingredientes:
+  - grupo: Arroz
+    items:
+      - texto: 120 g de arroz basmati, lavado
+      - texto: 3 vainas de cardamomo
+      - texto: ½ rama de canela
+      - texto: 1 clavo
+      - texto: 220 ml de caldo de pollo bajo en sal
+      - texto: ¼ de cucharadita de sal
+      - texto: 2 cucharadas de bebida de soja sin azúcar
+        ingrediente: leche-soja-sin-azucar
+  - grupo: Carne
+    items:
+      - texto: 2 cucharillas de aceite de oliva suave o de girasol
+      - texto: ½ cebolla, en láminas finas
+      - texto: 2 cucharaditas de concentrado de tomate
+      - texto: 2 dientes de ajo, picados
+      - texto: 2 cucharaditas de jengibre fresco picado
+      - texto: 1 cucharadita de garam masala
+      - texto: ¼ de cucharadita de pimentón dulce y una pizca de cayena
+      - texto: Una pizca de hinojo molido
+      - texto: Una pizca de cúrcuma
+      - texto: 1 anís estrellado
+      - texto: Una pizca de semillas de comino
+      - texto: 250 g de carne picada magra de ternera (máximo 5 % de grasa)
+      - texto: ¼ de cucharadita de sal y pimienta negra
+      - texto: 2 cucharadas de yogur griego 0 %
+      - texto: Un buen puñado de cilantro picado, repartido en dos
+  - grupo: Raita
+    items:
+      - texto: 100 g de yogur griego 0 %
+      - texto: Una pizca de semillas de comino
+      - texto: 1 cucharada de agua
+      - texto: Sal y pimienta
+pasos:
+  - Poner en una cazuela con tapa el arroz, el cardamomo, la canela, el clavo, el caldo y la sal. Tapar, llevar a ebullición a fuego medio-alto y después cocer a fuego bajo 10 minutos.
+  - Mientras, calentar una cucharilla de aceite en una sartén antiadherente a fuego medio y rehogar la cebolla con un poco de sal 2 minutos, hasta que se ablande. Añadir el concentrado de tomate y cocinar otros 2 minutos.
+  - Apartar la cebolla a un lado, poner en el hueco la otra cucharilla de aceite y echar el ajo, el jengibre, las especias y el anís. Remover 30 segundos.
+  - Mezclar todo con la cebolla, añadir la carne, salpimentar y cocinar unos 3 minutos, deshaciéndola, hasta que deje de estar rosada. Apagar el fuego y mezclar con las 2 cucharadas de yogur.
+  - Regar el arroz con la bebida de soja, repartir encima la carne en una capa y la mitad del cilantro. Tapar y cocer 8 minutos más, hasta que el arroz esté hecho. Si se queda seco antes, añadir un par de cucharadas de agua.
+  - Mientras, preparar la raita mezclando el yogur con el comino, el agua, sal y pimienta.
+  - Esponjar el arroz con un tenedor, retirar el anís y las especias enteras que se vean y terminar con el resto del cilantro. Servir caliente con la raita aparte.
+fuente: https://cooking.nytimes.com/recipes/762489730-beef-biryani
