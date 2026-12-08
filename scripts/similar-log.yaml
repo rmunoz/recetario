@@ -191,3 +191,11 @@ entradas:
     fallo_lexico: false
     falso_positivo: false
     nota: mismo estilo asiático, pero esta es un salteado con brócoli y tofu rebozado en maicena
+  - fecha: 2026-12-08
+    candidata: Mejillones con alubias blancas, ajo y romero
+    mejor_coincidencia: guiso-de-gambas-y-alubias-al-limon
+    puntuacion: 0.18
+    decision: nueva
+    fallo_lexico: false
+    falso_positivo: false
+    nota: comparten marisco con alubias y limón, pero esta es de mejillones al vapor con ajo y romero
