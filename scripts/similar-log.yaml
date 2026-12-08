@@ -223,3 +223,11 @@ entradas:
     fallo_lexico: false
     falso_positivo: false
     nota: descartada porque la adaptación de aceite cambia demasiado el plato
+  - fecha: 2026-12-08
+    candidata: Shrimp scampi (gambas al ajillo con pasta)
+    mejor_coincidencia: gambas-al-ajillo-con-garbanzos-crujientes
+    puntuacion: 0.25
+    decision: variante
+    fallo_lexico: false
+    falso_positivo: false
+    nota: misma base de ajo, vino y limón; cambia los garbanzos por pasta

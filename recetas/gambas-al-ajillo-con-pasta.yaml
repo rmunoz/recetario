@@ -1,0 +1,29 @@
+titulo: Gambas al ajillo con pasta (scampi)
+tags: [gambas, marisco, pasta, ajo, limon, sarten, italiana, rapida, alta-en-proteina]
+raciones: 2
+kcal_racion: 470
+proteina_racion_g: 43
+aceite_cucharillas: 2
+momento: [comida]
+sodio: medio
+variante_de: gambas-al-ajillo-con-garbanzos-crujientes
+variante_resumen: Sin garbanzos, con salsa de vino y limón sobre pasta
+ingredientes:
+  - texto: 140 g de linguine o espaguetis
+  - texto: 2 cucharillas de aceite de oliva
+    ingrediente: aceite-oliva
+  - texto: 3 dientes de ajo, picados
+  - texto: 60 ml de vino blanco seco o caldo
+  - texto: ¼ de cucharadita de sal, y algo para el agua de la pasta
+  - texto: Una pizca de copos de chile
+  - texto: Pimienta negra recién molida
+  - texto: 350 g de gambas o langostinos grandes pelados
+  - texto: Un buen puñado de perejil picado
+  - texto: El zumo de ½ limón
+pasos:
+  - Poner a cocer la pasta en agua con poca sal. Antes de escurrirla, reservar media taza del agua de cocción.
+  - Calentar el aceite en una sartén amplia antiadherente y rehogar el ajo 1 minuto, hasta que huela bien.
+  - Añadir el vino, la sal, el chile y bastante pimienta, llevar a ebullición suave y dejar que se reduzca a la mitad, unos 2 minutos.
+  - Echar las gambas y saltearlas 2-4 minutos, según el tamaño, hasta que se pongan rosadas.
+  - Incorporar el perejil, el zumo de limón y la pasta escurrida, y mezclar con un poco del agua reservada para que la salsa la envuelva. Servir enseguida.
+fuente: https://cooking.nytimes.com/recipes/9101-classic-shrimp-scampi
