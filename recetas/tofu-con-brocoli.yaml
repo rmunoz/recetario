@@ -1,0 +1,41 @@
+titulo: Tofu con brócoli
+tags: [tofu, brocoli, soja, asiatica, vegetariana, sarten, alta-proteina, comida]
+raciones: 2
+kcal_racion: 660
+proteina_racion_g: 38
+aceite_cucharillas: 3
+momento: [comida]
+sodio: alto
+ingredientes:
+  - grupo: Salsa
+    items:
+      - texto: 3 cucharadas (45 ml) de salsa de soja baja en sal
+        ingrediente: salsa-soja
+      - texto: 1 cucharilla de aceite de sésamo
+      - texto: 2 cucharaditas de azúcar moreno
+      - texto: 1 cucharadita de maicena
+      - texto: 120 ml de agua
+  - grupo: Salteado
+    items:
+      - texto: 400 g de tofu firme
+      - texto: 1 cucharada de maicena, para rebozar
+      - texto: 2 cucharillas de aceite de oliva suave o de girasol
+      - texto: 500 g de brócoli en ramilletes
+      - texto: 4 dientes de ajo
+      - texto: 2 cucharaditas de jengibre fresco picado
+      - texto: 3 cebolletas
+  - grupo: Para servir
+    items:
+      - texto: 100 g de arroz en crudo
+      - texto: 2 cucharaditas de semillas de sésamo tostado
+        ingrediente: semillas-sesamo-tostado
+pasos:
+  - Batir en un bol la salsa de soja, el aceite de sésamo, el azúcar, la cucharadita de maicena y el agua. Reservar.
+  - Poner el arroz a cocer. Picar fino el ajo, el jengibre y las cebolletas.
+  - Cortar el tofu en dados de unos 2,5 cm, secarlos bien con papel de cocina y mezclarlos en un bol con la cucharada de maicena hasta que queden cubiertos.
+  - Calentar una cucharilla de aceite en una sartén grande antiadherente a fuego medio. Dorar el tofu por todos los lados, 10-12 minutos, y reservar en un plato.
+  - En la misma sartén, calentar la otra cucharilla, repartir el brócoli y dejarlo sin mover 2-3 minutos, hasta que se tueste por debajo. Remover y cocinar otros 2-3 minutos. Si queda muy duro, añadir un par de cucharadas de agua y tapar un momento.
+  - Añadir el ajo, el jengibre y la cebolleta, con un chorrito de agua si se agarran, y remover 1-2 minutos hasta que huelan bien.
+  - Bajar el fuego, devolver el tofu, remover la salsa e incorporarla. Dejar que hierva suave 30-60 segundos, moviendo, hasta que todo quede glaseado.
+  - Servir con el arroz y el sésamo por encima.
+fuente: https://cooking.nytimes.com/recipes/758205344-tofu-and-broccoli

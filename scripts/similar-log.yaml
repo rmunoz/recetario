@@ -183,3 +183,11 @@ entradas:
     fallo_lexico: false
     falso_positivo: false
     nota: solo comparten lentejas; esta es un aperitivo horneado
+  - fecha: 2026-12-08
+    candidata: Tofu con brócoli
+    mejor_coincidencia: tofu-glaseado
+    puntuacion: 0.33
+    decision: nueva
+    fallo_lexico: false
+    falso_positivo: false
+    nota: mismo estilo asiático, pero esta es un salteado con brócoli y tofu rebozado en maicena
