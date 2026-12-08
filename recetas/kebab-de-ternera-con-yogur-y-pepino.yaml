@@ -1,0 +1,37 @@
+titulo: Kebab de ternera aplastado con yogur y pepino
+tags: [ternera, carne-roja, yogur, pepino, kebab, sarten, oriente-medio, alta-en-proteina]
+raciones: 2
+kcal_racion: 490
+proteina_racion_g: 45
+aceite_cucharillas: 0
+momento: [comida]
+sodio: medio
+ingredientes:
+  - grupo: Yogur con pepino
+    items:
+      - texto: 2 yogures griegos 0 % (altos en proteína, unos 250 g)
+      - texto: 1 pepino pequeño (unos 150 g), rallado grueso
+      - texto: 1½ cucharadas de menta picada
+      - texto: ½ diente de ajo, rallado fino
+      - texto: ¼ de cucharadita de sal
+  - grupo: Carne
+    items:
+      - texto: 250 g de carne picada magra de ternera (máximo 5 % de grasa)
+      - texto: ½ cebolla pequeña, rallada gruesa
+      - texto: ¼ de cucharadita de cúrcuma
+      - texto: ¼ de cucharadita de sal
+      - texto: Pimienta negra abundante
+      - texto: 15 g de nueces troceadas
+      - texto: 1 cucharada de pasas o arándanos secos
+  - grupo: Para servir
+    items:
+      - texto: 2 cucharadas de granos de granada (opcional)
+      - texto: Hojas de menta
+      - texto: 2 panes de pita integrales (unos 60 g cada uno)
+pasos:
+  - Mezclar en un bol el yogur, el pepino, la menta picada y el ajo. Guardarlo en la nevera.
+  - En otro bol, amasar la carne con la cebolla, la cúrcuma, su parte de sal y bastante pimienta.
+  - Calentar una sartén grande de fondo grueso a fuego medio-alto hasta que esté muy caliente. Repartir la carne en trozos grandes e irregulares con dos cucharas o con las manos y aplastarlos un poco. Dejarlos sin mover 6-8 minutos, hasta que estén tostados y crujientes por debajo.
+  - Remover y romper los trozos más grandes. Añadir las nueces y las pasas y cocinar 2-3 minutos, removiendo a menudo, hasta que la carne esté hecha y las nueces tostadas.
+  - Salar el yogur y extenderlo en una fuente. Poner la carne encima y terminar con la granada y la menta. Servir con el pan de pita templado.
+fuente: https://cooking.nytimes.com/recipes/1026425-smashed-beef-kebab-with-cucumber-yogurt

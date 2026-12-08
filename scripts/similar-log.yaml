@@ -239,3 +239,11 @@ entradas:
     fallo_lexico: false
     falso_positivo: false
     nota: nada parecido; no había recetas de vieiras
+  - fecha: 2026-12-08
+    candidata: Kebab de ternera aplastado con yogur y pepino
+    mejor_coincidencia: coliflor-especiada-con-yogur-y-granada
+    puntuacion: 0.12
+    decision: nueva
+    fallo_lexico: false
+    falso_positivo: false
+    nota: nada parecido
