@@ -199,3 +199,11 @@ entradas:
     fallo_lexico: false
     falso_positivo: false
     nota: comparten marisco con alubias y limón, pero esta es de mejillones al vapor con ajo y romero
+  - fecha: 2026-12-08
+    candidata: Pescado blanco con soja, jengibre y tirabeques
+    mejor_coincidencia: salmon-con-soja-miel-y-limon
+    puntuacion: 0.15
+    decision: nueva
+    fallo_lexico: false
+    falso_positivo: false
+    nota: nada parecido; solo comparten la soja y el jengibre
