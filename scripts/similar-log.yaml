@@ -207,3 +207,11 @@ entradas:
     fallo_lexico: false
     falso_positivo: false
     nota: nada parecido; solo comparten la soja y el jengibre
+  - fecha: 2026-12-08
+    candidata: Espaguetis con almejas
+    mejor_coincidencia: borraja-con-almejas
+    puntuacion: 0.25
+    decision: nueva
+    fallo_lexico: false
+    falso_positivo: false
+    nota: comparten almejas y vino blanco, pero esta es un plato de pasta

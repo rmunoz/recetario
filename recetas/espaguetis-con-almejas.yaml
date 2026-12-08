@@ -1,0 +1,26 @@
+titulo: Espaguetis con almejas
+tags: [pasta, espaguetis, almejas, marisco, italiana, rapida, plato-unico]
+raciones: 2
+kcal_racion: 420
+proteina_racion_g: 18
+aceite_cucharillas: 2
+momento: [comida]
+sodio: medio
+ingredientes:
+  - texto: 500 g de almejas o chirlas
+  - texto: 160 g de espaguetis
+  - texto: 2 cucharillas de aceite de oliva
+    ingrediente: aceite-oliva
+  - texto: 2 dientes de ajo, picados
+  - texto: 1 guindilla seca (o ½ cucharadita de copos de chile)
+  - texto: 120 ml de vino blanco seco o vermut blanco seco
+  - texto: 2-3 cucharadas de perejil fresco picado
+  - texto: Sal para el agua de cocción
+pasos:
+  - Dejar las almejas en agua fría con sal para que suelten la arena. Poner a hervir una olla grande con agua poco salada.
+  - Cocer los espaguetis hasta que les falte un poco, porque terminan de hacerse en la salsa. Reservar una taza del agua de cocción antes de escurrirlos.
+  - Mientras, poner en una cazuela amplia a fuego medio-bajo el aceite, el ajo y la guindilla y sofreír con suavidad, sin que el ajo se dore.
+  - Escurrir y aclarar las almejas, añadirlas con el vino y tapar. Deberían abrirse en unos 2 minutos.
+  - Incorporar la pasta escurrida, tapar y agitar la cazuela. Dejar 1-2 minutos al fuego hasta que la pasta esté a punto, con un poco del agua reservada si queda seca.
+  - Desechar las almejas que no se hayan abierto, añadir la mitad del perejil y remover. Servir con el resto del perejil por encima.
+fuente: https://cooking.nytimes.com/recipes/11952-spaghetti-with-clams
