@@ -231,3 +231,11 @@ entradas:
     fallo_lexico: false
     falso_positivo: false
     nota: misma base de ajo, vino y limón; cambia los garbanzos por pasta
+  - fecha: 2026-12-08
+    candidata: Vieiras a la mantequilla con limón y hierbas
+    mejor_coincidencia: linguine-con-ajo-y-limon
+    puntuacion: 0.19
+    decision: nueva
+    fallo_lexico: false
+    falso_positivo: false
+    nota: nada parecido; no había recetas de vieiras
